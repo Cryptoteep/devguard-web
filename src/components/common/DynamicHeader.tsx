@@ -67,8 +67,8 @@ export default function DynamicHeader({ Title, menu, z }: Props) {
           <div>
             <OrganizationDropDown />
           </div>
-          <div className="flex w-full flex-row items-center justify-between">
-            <h1 className="font-display whitespace-nowrap text-lg font-semibold leading-7 text-header-foreground">
+          <div className="flex w-full min-w-0 flex-row items-center justify-between">
+            <h1 className="font-display min-w-0 overflow-hidden text-lg font-semibold leading-7 text-header-foreground">
               {Title}
             </h1>
 
